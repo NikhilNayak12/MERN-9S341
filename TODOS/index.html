@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="todo-container-out">
+    <h1>TODO LIST</h1>
+    <div>
+        <label for="title">Title:</label> <input type="text" id="todoInput" placeholder="Title">
+    </div>
+    <br>
+    <div>
+        <label for="description">Description:</label> <input type="text" id="todoDescription" placeholder="Description">
+    </div>
+    <br>
+
+    <button onclick="addTask()" class="btn">Add</button>
+    <br>
+    <h2>Tasks List</h2>
+    <div class="task-container">
+        <ul id="todoList">
+    </div>
+    </ul>
+    </div>
+</body>
+</html>

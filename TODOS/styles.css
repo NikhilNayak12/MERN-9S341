@@ -1,0 +1,43 @@
+.todo-container-out{
+    background-color: #2c3ec4;
+    border: 2px solid black;
+    height: fit-content;
+    padding: 100px;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: georgia;
+}
+.task-container{
+    background-color: rgb(69, 174, 240);
+    height: 140px;
+    width: 500px;
+    border: solid rgb(24, 142, 24) 2px;
+    border-radius: 30px;
+    /* padding: 50px; */
+}
+
+h1{
+    color: rgb(251, 255, 207);
+}
+
+label{
+    font-family: georgia;
+    font-weight: 800;
+}
+
+input{
+    background-color: rgb(248, 201, 143);
+    height: 40px;
+    border: 2px solid rgb(255, 194, 73);
+    border-radius: 5px;
+}
+
+.btn{
+    background-color: rgb(242, 148, 34);
+
+    height: 50px;
+    width: 100px;
+    border-radius: 8px;
+}
